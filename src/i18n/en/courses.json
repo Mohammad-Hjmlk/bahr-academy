@@ -1,0 +1,27 @@
+{
+  "hero": {
+  "title": "Start a New Adventure",
+  "description": "A strong start to learning something new can help you progress"
+},
+  "listTitle": "Course list",
+  "searchPlaceholder": "What do you want to learn?",
+  "sort": {
+    "cheapest": "Cheapest",
+    "expensive": "Most expensive"
+  },
+  "filter": {
+    "title": "Filter",
+    "showMore": "Show {{count}} more",
+    "reset": "Clear filters",
+    "apply": "Apply & show results",
+    "showLess": "Show less",
+    "projectType": "Project type",
+    "price": "Price",
+    "from": "From {{value}} Toman",
+    "to": "To {{value}} Toman"
+  },
+  "item": {
+    "capacity": "Capacity: {{value}} people",
+    "registrants": "Enrolled: {{value}} people"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "email": {
+    "invalid": "Please enter a valid email address.",
+    "required": "Email is required."
+  },
+  "code": {
+    "length": "The verification code must be 6 characters.",
+    "required": "The verification code is required."
+  },
+  "phone": {
+    "required": "Phone number is required."
+  },
+  "password": {
+    "min": "Password must be at least 5 characters.",
+    "required": "Password is required."
+  },
+  "confirm": {
+    "mismatch": "The password and its confirmation do not match.",
+    "required": "Please repeat your password."
+  },
+  "ticket": {
+    "titleRequired": "Ticket title is required.",
+    "messageMin": "The message must be at least 10 characters.",
+    "messageRequired": "Message is required."
+  }
+}

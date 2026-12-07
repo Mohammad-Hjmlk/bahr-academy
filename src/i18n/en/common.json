@@ -1,0 +1,124 @@
+{
+  "brand": {
+    "name": "Bahr Coding Academy",
+    "nameSpaced": "Bahr Coding Academy",
+    "logoAlt": "Academy logo"
+  },
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "blogs": "Our Blog",
+    "blogsMobile": "News & Articles",
+    "about": "About Us",
+    "menu": "Menu",
+    "userPanel": "User panel",
+    "loginSignup": "Login / Sign up",
+    "theme": "Dark / Light mode",
+    "settings": "Settings",
+    "appearance": "Appearance",
+    "light": "Light",
+    "dark": "Dark",
+    "language": "Language",
+    "mainPage": "Home page"
+  },
+  "footer": {
+    "description": "Lorem ipsum is placeholder text commonly used in the printing and graphic design industry. It fills columns and rows of newspapers and magazines as needed, serves a wide range of practical uses in today's technology, and helps improve everyday tools. Many books over the past, present and future call for deep knowledge of society and its experts.",
+    "nav": {
+      "home": "Home",
+      "courses": "Courses",
+      "blogs": "Blogs",
+      "about": "About Us"
+    },
+    "social": {
+      "dark": "Social media",
+      "accent": "links"
+    },
+    "address": {
+      "dark": "Company",
+      "accent": "address",
+      "value": "Mazandaran, Sari, the best place for ..."
+    },
+    "contact": {
+      "dark": "Contact",
+      "accent": "us"
+    }
+  },
+  "actions": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "back": "Back",
+    "send": "Send",
+    "reply": "Reply",
+    "viewMore": "View more"
+  },
+  "status": {
+    "loading": "Loading...",
+    "sending": "Sending...",
+    "pleaseWait": "Please wait..."
+  },
+  "feedback": {
+    "success": "Operation completed successfully",
+    "loadingAlt": "Loading"
+  },
+  "price": "{{value}} Toman",
+  "courseCard": {
+    "level": "Beginner",
+    "category": "Programming"
+  },
+  "favorite": {
+    "add": "Add to favorites"
+  },
+  "ai": {
+    "title": "Smart assistant",
+    "greeting": "Hi! How can I help you?",
+    "typing": "Typing...",
+    "placeholder": "Type your question...",
+    "send": "Send",
+    "questionLabel": "User question",
+    "systemPrompt": "You are the assistant of the Bahr Coding Academy website.\nThe site includes courses, a blog, teachers, login and sign-up, and a user panel.\nThe user panel includes the dashboard, my courses, reservations, favorites, homework, profile, security settings, notifications, tickets and comments.\nTo reserve a course or give a rating, the user must be logged in.\nAnswer only in the user's language, briefly and simply.\nIf you don't know exact information such as a course price, don't guess; guide the user to the course page or to support.",
+    "errors": {
+      "connection": "Could not connect to the AI service.",
+      "noAnswer": "Failed to get a response from the AI."
+    }
+  },
+  "comments": {
+    "title": "User comments ({{total}})",
+    "sort": {
+      "newest": "Newest",
+      "mostLiked": "Most liked",
+      "replied": "Most replied"
+    },
+    "loading": "Loading comments...",
+    "empty": "No comments yet. Be the first!",
+    "pending": "Pending approval",
+    "avatarFallback": "U",
+    "form": {
+      "heading": "Write your comment",
+      "titlePlaceholder": "Title",
+      "bodyPlaceholder": "Write about your experience with this course...",
+      "submit": "Submit comment",
+      "submitted": "Your comment was submitted and will appear after approval"
+    },
+    "reply": {
+      "defaultTitle": "Reply",
+      "placeholder": "Write your reply...",
+      "submit": "Send reply",
+      "sent": "Your reply was submitted and will appear after approval"
+    }
+  },
+  "errors": {
+    "requestFailed": "The request failed.",
+    "network": "Could not connect to the server.",
+    "addAccount": "Failed to add the account.",
+    "sendMessage": "Failed to send the message.",
+    "createTicket": "Failed to send the ticket.",
+    "selectImage": "Failed to select the image",
+    "changePassword": "Failed to change the password",
+    "editSecurity": "Failed to update the security settings",
+    "submitHomework": "Failed to submit the homework.",
+    "sendHomeworkFile": "Failed to upload the homework file.",
+    "markNotification": "Failed to mark the notification.",
+    "attendance": "Failed to record attendance."
+  }
+}

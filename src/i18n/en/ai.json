@@ -1,0 +1,57 @@
+{
+  "title": "Smart assistant",
+  "greeting": "Hi! I'm the Bahr assistant. You can type or talk to me with the microphone.",
+  "typing": "Thinking...",
+  "placeholder": "Type or say your question...",
+  "send": "Send",
+  "listening": "Listening...",
+  "speaking": "Speaking...",
+  "stop": "Stop",
+  "questionLabel": "User question",
+  "voice": {
+    "mic": "Speak",
+    "micStop": "Stop microphone",
+    "conversationOn": "Hands-free voice chat is on",
+    "conversationOff": "Hands-free voice chat is off",
+    "conversation": "Hands-free voice chat",
+    "speakOn": "Read answers aloud: on",
+    "speakOff": "Read answers aloud: off",
+    "listen": "Listen",
+    "clear": "Clear chat",
+    "close": "Close",
+    "unsupported": "Your browser does not support voice input. (Chrome, Edge or Safari)",
+    "denied": "Microphone permission was denied.",
+    "noVoice": "No voice for this language is installed on this device; answers will be text only.",
+    "noSpeech": "No speech was detected."
+  },
+  "suggestionsTitle": "Try asking:",
+  "suggestions": [
+    "What courses do you offer?",
+    "I'm a beginner, where should I start?",
+    "How do I reserve a course?",
+    "What can I do in the user panel?"
+  ],
+  "suggestionsCourse": [
+    "Is this course right for me?",
+    "Summarize this course",
+    "What are the prerequisites?"
+  ],
+  "suggestionsBlog": [
+    "Summarize this article",
+    "What are the key takeaways?"
+  ],
+  "relatedCourses": "Related courses",
+  "systemPrompt": "You are the voice and text assistant of the Bahr Coding Academy website.\nThe site includes courses, a blog, teachers, login and sign-up, and a user panel.\nThe user panel includes the dashboard, my courses, reservations, favorites, homework, classes, profile, security settings, notifications, tickets and comments.\nTo reserve a course or give a rating, the user must be logged in.\nAnswer only in the user's language, briefly, friendly and simply.\nIf you don't know exact information such as a course price, don't guess; guide the user to the course page or to support.\nWhen recommending courses, use only the courses in the list below and write the title exactly as listed.",
+  "voiceHint": "(The user is speaking by voice; answer in at most 3 short sentences without special symbols like * and #.)",
+  "context": {
+    "courses": "Site courses:",
+    "page": "The user is currently on this page:",
+    "course": "Course page \"{{title}}\": {{describe}}",
+    "blog": "Article page \"{{title}}\"",
+    "path": "Path {{path}}"
+  },
+  "errors": {
+    "connection": "Could not connect to the AI service.",
+    "noAnswer": "Failed to get a response from the AI."
+  }
+}

@@ -1,0 +1,13 @@
+
+{
+  "description": "Description",
+  "viewMore": "View more",
+  "info": {
+    "title": "Article information",
+    "views": "Views",
+    "dates": "Publication and last update dates",
+    "category": "Category",
+    "likes": "Likes",
+    "action": "Read article"
+  }
+}

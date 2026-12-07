@@ -1,0 +1,29 @@
+
+{
+  "description": "Description",
+  "relatedCourses": "Related courses",
+  "viewMore": "View more",
+  "info": {
+    "title": "Course information",
+    "students": "Number of students",
+    "dates": "Course start and end dates",
+    "status": "Course status",
+    "price": "Price",
+    "reserving": "Reserving...",
+    "reserved": "Reserved",
+    "reserve": "Reserve course"
+  },
+  "rating": {
+    "heading": "Course rating",
+    "saved": "Your rating has been submitted",
+    "give": "Rate this course",
+    "points": "{{value}} points",
+    "choose": "Choose your rating",
+    "selectPrompt": "Click on the stars",
+    "outOf": "{{value}} out of 5",
+    "submitting": "Submitting...",
+    "submit": "Submit rating",
+    "cancel": "Cancel",
+    "loginRequired": "Please log in to rate this course."
+  }
+}

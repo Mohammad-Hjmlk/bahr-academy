@@ -1,0 +1,68 @@
+
+{
+  "hero": {
+    "tagline": "Focused learning, rapid <accent>progress</accent>",
+    "title": "<accent>Bahr</accent> Coding Academy",
+    "description": "Bahr is a specialized programming academy for everyone, from children to adults. Lorem ipsum is dummy text with simplified, unintelligible content from the printing industry, used by graphic designers.",
+    "cta": {
+      "start": "Start learning!",
+      "viewCourses": "View courses"
+    },
+    "stats": {
+      "students": "Active students in our courses",
+      "teachers": "Top teachers in Iran"
+    }
+  },
+  "honors": {
+    "courses": "Specialized courses",
+    "experience": "Years of experience",
+    "students": "Skilled students"
+  },
+  "servicesTitle": "Services we offer you throughout the courses",
+  "services": {
+    "certificate": {
+      "title": "Valid certificate",
+      "desc": "With our certificate you can easily get hired anywhere."
+    },
+    "exams": {
+      "title": "Exams",
+      "desc": "With placement tests you can measure your level of knowledge."
+    },
+    "consulting": {
+      "title": "24/7 consulting",
+      "desc": "Our consultants are available around the clock to answer your questions."
+    },
+    "jobs": {
+      "title": "Job opportunities",
+      "desc": "Job opportunities are suggested to you based on your skill level."
+    }
+  },
+  "goalsTitle": "Our goals at the academy",
+  "goals": {
+    "talent": {
+      "title": "Talent discovery",
+      "desc": "Finding your interests and talents in our courses through aptitude questionnaires, regardless of age, field of study, geography, gender and more ..."
+    },
+    "specialized": {
+      "title": "Specialized training",
+      "desc": "Specialized and complementary workshops for working with popular job-market platforms, plus competitive online team terms that build teamwork and more ..."
+    },
+    "jobReady": {
+      "title": "Job market preparation",
+      "desc": "CV sessions for building a resume and a technical resume, domestic and international high schools, internships and preparation for companies."
+    },
+    "guidance": {
+      "title": "Guidance and motivation",
+      "desc": "Getting to know technological approaches, from coding languages to hands-on projects, to spark creative thinking throughout the learning process."
+    }
+  },
+  "topCourses": {
+    "title": "Top courses of the week"
+  },
+  "topBlogs": {
+    "title": "Top blogs of the week"
+  },
+  "teachers": {
+    "title": "Top teachers of the week"
+  }
+}

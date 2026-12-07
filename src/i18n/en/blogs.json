@@ -1,0 +1,24 @@
+{
+
+  "hero": {
+  "title": "More Insight, Better Understanding",
+  "description": "In our blogs we deepen your knowledge of the technology you're learning"
+},
+  "listTitle": "Blog list",
+  "searchPlaceholder": "What are you looking for?",
+  "sort": {
+    "default": "Default",
+    "newest": "Newest",
+    "oldest": "Oldest",
+    "mostViewed": "Most viewed"
+  },
+  "filter": {
+    "title": "Filter",
+    "showMore": "Show {{count}} more",
+    "reset": "Clear filters",
+    "apply": "Apply & show results",
+    "showLess": "Show less",
+    "category": "Category",
+    "all": "All"
+  }
+}

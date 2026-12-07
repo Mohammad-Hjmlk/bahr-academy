@@ -1,0 +1,147 @@
+
+:root {
+  color-scheme: light;
+
+  /* Brand colors */
+  --color-primary: #6246df;
+  --color-primary-hover: #5237c9;
+  --color-primary-dark: #4736a8;
+  --color-primary-soft: #f3f0ff;
+  --color-secondary: #afb3ff;
+  --color-accent: #917de9;
+  --color-decoration: #838cf1;
+  --color-on-primary: #ffffff;
+
+  /* Text colors */
+  --color-text-primary: #2f2f2f;
+  --color-text-secondary: #707070;
+  --color-text-inverse: #fcfcfc;
+  --color-text-heading: #111111;
+  --color-text-strong: #000000;
+  --color-text-dark: #263238;
+  --color-text-muted: #bfbfbf;
+
+  /* Background and border */
+  --color-bg: #ffffff;
+  --color-bg-soft: #fcfcfc;
+  --color-bg-muted: #f6f6f6;
+  --color-bg-track: #f1f1f1;
+  --color-border: #bfbfbf;
+  --color-border-soft: #eeeef4;
+  --color-border-focus: var(--color-primary);
+
+  /* Status */
+  --color-danger: #fb2c36;
+  --color-danger-light: #f87171;
+  --color-danger-soft: #ffe2e2;
+  --color-danger-strong: #c10007;
+  --color-success: #00a63e;
+  --color-success-soft: #dcfce7;
+  --color-success-strong: #008236;
+
+  /* Rating and range slider */
+  --color-star: #f5a524;
+  --color-star-empty: #e8e8ef;
+  --color-range-track: #d1d5db;
+  --color-range-fill: #7c3aed;
+
+  /* Typography */
+  --font-size-2xs: 10px;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-md: 18px;
+  --font-size-lg: 20px;
+  --font-size-subtitle: 22px;
+  --font-size-title: 24px;
+  --font-size-xl: 32px;
+  --font-size-2xl: 48px;
+  --font-size-3xl: 64px;
+
+  --font-kalameh: "kalameh", sans-serif;
+  --font-dana: "dana", sans-serif;
+  --font-yekan: "yekan", sans-serif;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-control: 10px;
+  --radius-md: 12px;
+  --radius-icon: 15px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 4px 13.9px 2px rgba(135, 89, 242, 0.24);
+  --shadow-glow: 0 -1px 54.6px 8px rgba(71, 54, 168, 0.2);
+  --shadow-soft: 0 0 31.6px -12px rgba(145, 125, 233, 0.28);
+  --shadow-hover: 0 0 36.7px -12px rgba(145, 125, 233, 0.42);
+  --shadow-core: 0 0 9px 4px rgba(145, 125, 233, 0.49);
+  --shadow-dropdown: 0 1px 4.3px 1px rgba(0, 0, 0, 0.25);
+  --shadow-raised: 0 4px 4px rgba(0, 0, 0, 0.14);
+  --shadow-footer: 0 2px 5.5px 3px #b2afd4;
+  --shadow-service: 0 4px 20px rgb(98 70 223 / 15%);
+  --color-footer-band: rgba(71, 54, 168, 0.69);
+  --color-footer-nav: rgba(71, 54, 168, 0.78);
+}
+
+/* **       دارک        **   */
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-primary: #7a66f0;
+  --color-primary-hover: #8f7ff5;
+  --color-primary-dark: #b3a7ff;
+  --color-primary-soft: #2a2550;
+  --color-secondary: #4a4d8f;
+  --color-accent: #a898f0;
+  --color-decoration: #838cf1;
+  --color-on-primary: #ffffff;
+
+  --color-text-primary: #ececf1;
+  --color-text-secondary: #a0a0b4;
+  --color-text-inverse: #ffffff;
+  --color-text-heading: #f5f5f7;
+  --color-text-strong: #ffffff;
+  --color-text-dark: #d5dbe0;
+  --color-text-muted: #6b6b80;
+
+  --color-bg: #14141c;
+  --color-bg-soft: #1b1b26;
+  --color-bg-muted: #242433;
+  --color-bg-track: #2e2e40;
+  --color-border: #3a3a4d;
+  --color-border-soft: #2b2b3b;
+
+  --color-danger: #ff6b73;
+  --color-danger-light: #ff8a90;
+  --color-danger-soft: #3a1a1f;
+  --color-danger-strong: #ff9aa0;
+  --color-success: #34d399;
+  --color-success-soft: #12332a;
+  --color-success-strong: #6ee7b7;
+
+  --color-star-empty: #3a3a4d;
+  --color-range-track: #3f3f55;
+  --color-range-fill: #9b87ff;
+
+  --shadow-card: 0 4px 13.9px 2px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 -1px 54.6px 8px rgba(0, 0, 0, 0.35);
+  --shadow-soft: 0 0 31.6px -12px rgba(0, 0, 0, 0.6);
+  --shadow-hover: 0 0 36.7px -12px rgba(122, 102, 240, 0.5);
+  --shadow-core: 0 0 9px 4px rgba(122, 102, 240, 0.4);
+  --shadow-dropdown: 0 1px 4.3px 1px rgba(0, 0, 0, 0.6);
+  --shadow-raised: 0 4px 4px rgba(0, 0, 0, 0.4);
+  --shadow-footer: 0 2px 5.5px 3px rgba(0, 0, 0, 0.5);
+  --shadow-service: 0 4px 20px rgb(0 0 0 / 40%);
+  --color-footer-band: rgba(40, 34, 92, 0.85);
+  --color-footer-nav: rgba(52, 44, 120, 0.9);
+}

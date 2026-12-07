@@ -1,0 +1,28 @@
+{
+  "hero": {
+    
+     "title": "شروع ماجراجویی جدید",
+    "description": "یک شروع قوی برای یادگیری یک مسئله جدید میتونه تو پیشرفت کمکت کنه"
+  },
+  "listTitle": "لیست دوره ها",
+  "searchPlaceholder": "چی میخوای یاد بگیری؟",
+  "sort": {
+    "cheapest": "ارزان‌ترین",
+    "expensive": "گران‌ترین"
+  },
+  "filter": {
+    "title": "فیلتر",
+    "showMore": "نمایش {{count}} مورد دیگر",
+    "reset": "حذف فیلترها",
+    "apply": "اعمال و نمایش نتایج",
+    "showLess": "نمایش کمتر",
+    "projectType": "نوع پروژه",
+    "price": "قیمت",
+    "from": "از {{value}} تومان",
+    "to": "تا {{value}} تومان"
+  },
+  "item": {
+    "capacity": "ظرفیت: {{value}} نفر",
+    "registrants": "ثبت نام: {{value}} نفر"
+  }
+}

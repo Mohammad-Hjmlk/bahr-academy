@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* فونت‌ها از public/font خونده می‌شن (بدون /public در آدرس) */
+@font-face {
+  font-family: "kalameh";
+  src: url("/font/Kalameh.ttf");
+}
+
+@font-face {
+  font-family: "dana";
+  src: url("/font/Dana.ttf");
+}
+
+@font-face {
+  font-family: "yekan";
+  src: url("/font/Yekan.ttf");
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font-family: var(--font-kalameh);
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+}
+
+*,
+*::before,
+*::after {
+  transition:
+    background-color 0.5s ease,
+    color 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+
+/* ویجت گوگل ترنسلیت: بنر بالای صفحه و تغییر استایل بدنه رو خاموش می‌کنیم */
+.skiptranslate iframe.skiptranslate,
+body > .skiptranslate {
+  display: none !important;
+}
+
+body {
+  top: 0 !important;
+}
+
+#google_translate_element .goog-te-gadget {
+  font-size: 0;
+}
+
+#google_translate_element .goog-te-gadget-simple {
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-pill);
+  background: var(--color-bg-soft);
+  padding: 6px 12px;
+  font-size: var(--font-size-sm);
+}
+
+
+@keyframes attention {
+  0%, 100% { transform: translateY(0) scale(1); }
+  20% { transform: translateY(-10px) scale(1.08); }
+  40% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-5px) scale(1.04); }
+  60%, 100% { transform: translateY(0) scale(1); }
+}

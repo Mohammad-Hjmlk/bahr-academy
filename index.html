@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/icons/icon-48.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <meta name="theme-color" content="#6246df" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="بحر" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>آکادمی کدنویسی بحر</title>
+  </head>
+  <body>
+    
+  <div class="gtranslate_wrapper" style="position:fixed;bottom:0;right:0;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none"></div>
+
+  <div id="root"></div>
+
+  <script>
+    window.gtranslateSettings = {
+      default_language: "fa",
+      native_language_names: true,
+      languages: ["fa", "en"],
+      wrapper_selector: ".gtranslate_wrapper"
+    };
+  </script>
+
+  <script>
+    (function () {
+      var remove = Node.prototype.removeChild;
+      Node.prototype.removeChild = function (child) {
+        if (child.parentNode !== this) return child;
+        return remove.apply(this, arguments);
+      };
+      var insert = Node.prototype.insertBefore;
+      Node.prototype.insertBefore = function (node, ref) {
+        if (ref && ref.parentNode !== this) return node;
+        return insert.apply(this, arguments);
+      };
+    })();
+  </script>
+
+  <script
+    src="https://cdn.gtranslate.net/widgets/latest/dropdown.js"
+    defer
+  ></script>
+
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
